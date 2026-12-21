@@ -106,7 +106,7 @@ INSERT INTO Courses VALUES
 (114, 'Thermodynamics',             12, 4),
 (115, 'Structural Engineering',     13, 3);
 
--- 15 Instructors  (Salary ke bina, kyunki Salary baad me ALTER se aayega)
+-- 15 Instructors  
 INSERT INTO Instructors (InstructorID, FirstName, LastName, Email, DepartmentID) VALUES
 (1,  'Alice',  'Johnson',   'alice.johnson@univ.com',   1),
 (2,  'Bob',    'Lee',       'bob.lee@univ.com',         2),
@@ -124,7 +124,7 @@ INSERT INTO Instructors (InstructorID, FirstName, LastName, Email, DepartmentID)
 (14, 'Nina',   'Fernandez', 'nina.fernandez@univ.com',  13),
 (15, 'Omar',   'Khan',      'omar.khan@univ.com',       14);
 
--- 19 Enrollments (taaki "5 se zyada" aur "10 se zyada" wali queries chal sakein)
+-- 19 Enrollments 
 INSERT INTO Enrollments VALUES
 (1,  1,  101, '2022-08-01'),
 (2,  2,  102, '2021-08-01'),
