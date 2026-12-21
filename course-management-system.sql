@@ -1,5 +1,5 @@
 
-
+----------database creation-----------
 CREATE DATABASE universitydb;
 use universitydb;
 -- =====================================================================
